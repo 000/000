@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T22:09:47+00:00",
+ "generated_at": "2026-12-04T11:34:28+00:00",
  "source": "graphql",
  "name": "Tanat Tonguthaisri",
  "login": "000",
  "created_at": "2011-01-21T04:29:48Z",
  "followers": 32,
- "public_repos": 22,
+ "public_repos": 23,
  "stars": 9,
  "languages": [
   [
@@ -21,7 +21,7 @@
    2
   ]
  ],
- "contributions_last_year": 383,
+ "contributions_last_year": 385,
  "calendar": [
   [
    "2025-11-30",
@@ -1498,6 +1498,10 @@
   [
    "2026-12-03",
    0
+  ],
+  [
+   "2026-12-04",
+   2
   ]
  ],
  "pinned": [
@@ -1605,6 +1609,16 @@
  "pinned_source": "github",
  "repos": [
   {
+   "name": "CBR-QuATernaryons",
+   "description": "Neuro-symbolic case-based rotor attention and rule-gated episodic memory on 𝕊³ for ultra-long-context Transformers: projective retrieval, ternary prerequisite masking, fractional relative-rotor value adaptation, and null-sink fallback. PyTorch reference, formal proofs, and LaTeX source.",
+   "url": "https://github.com/000/CBR-QuATernaryons",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [],
+   "pushed_at": "2026-12-04T06:39:50Z"
+  },
+  {
    "name": "000",
    "description": "Profile README: neofetch-style SVG, live issue poll and daily feed, rebuilt by GitHub Actions",
    "url": "https://github.com/000/000",
@@ -1612,7 +1626,7 @@
    "stars": 0,
    "language": "Python",
    "topics": [],
-   "pushed_at": "2026-12-02T18:28:26Z"
+   "pushed_at": "2026-12-03T22:17:19Z"
   },
   {
    "name": "udacity-nd088-llm-product-proposal",

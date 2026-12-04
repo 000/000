@@ -32,11 +32,11 @@
 
 #### Recently shipped
 <!-- shipped:start -->
+- [CBR-QuATernaryons](https://github.com/000/CBR-QuATernaryons) <sub>2026-12-04</sub>
 - [udacity-nd088-llm-product-proposal](https://github.com/000/udacity-nd088-llm-product-proposal) <sub>2026-11-16</sub>
 - [background-samplers](https://github.com/000/background-samplers) <sub>2026-11-03</sub>
 - [000.github.io](https://github.com/000/000.github.io) <sub>2026-10-26</sub>
 - [clawd](https://github.com/000/clawd) <sub>2026-09-22</sub>
-- [PDF](https://github.com/000/PDF) <sub>2026-03-25</sub>
 <!-- shipped:end -->
 
 </td>
