@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T04:27:32+00:00",
+ "generated_at": "2026-12-06T04:00:23+00:00",
  "source": "graphql",
  "name": "Tanat Tonguthaisri",
  "login": "000",
  "created_at": "2011-01-21T04:29:48Z",
- "followers": 32,
+ "followers": 33,
  "public_repos": 23,
  "stars": 9,
  "languages": [
@@ -23,34 +23,6 @@
  ],
  "contributions_last_year": 385,
  "calendar": [
-  [
-   "2025-11-30",
-   0
-  ],
-  [
-   "2025-12-01",
-   1
-  ],
-  [
-   "2025-12-02",
-   0
-  ],
-  [
-   "2025-12-03",
-   0
-  ],
-  [
-   "2025-12-04",
-   0
-  ],
-  [
-   "2025-12-05",
-   0
-  ],
-  [
-   "2025-12-06",
-   0
-  ],
   [
    "2025-12-07",
    0
@@ -1506,6 +1478,10 @@
   [
    "2026-12-05",
    0
+  ],
+  [
+   "2026-12-06",
+   0
   ]
  ],
  "pinned": [
@@ -1620,7 +1596,7 @@
    "stars": 0,
    "language": "Python",
    "topics": [],
-   "pushed_at": "2026-12-04T11:40:18Z"
+   "pushed_at": "2026-12-05T04:42:04Z"
   },
   {
    "name": "CBR-QuATernaryons",
