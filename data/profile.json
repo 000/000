@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:06:52+00:00",
+ "generated_at": "2026-12-27T02:40:10+00:00",
  "source": "graphql",
  "name": "Tanat Tonguthaisri",
  "login": "000",
@@ -21,36 +21,8 @@
    2
   ]
  ],
- "contributions_last_year": 387,
+ "contributions_last_year": 392,
  "calendar": [
-  [
-   "2025-12-21",
-   4
-  ],
-  [
-   "2025-12-22",
-   12
-  ],
-  [
-   "2025-12-23",
-   0
-  ],
-  [
-   "2025-12-24",
-   1
-  ],
-  [
-   "2025-12-25",
-   0
-  ],
-  [
-   "2025-12-26",
-   0
-  ],
-  [
-   "2025-12-27",
-   0
-  ],
   [
    "2025-12-28",
    0
@@ -1505,7 +1477,11 @@
   ],
   [
    "2026-12-26",
-   0
+   4
+  ],
+  [
+   "2026-12-27",
+   1
   ]
  ],
  "pinned": [
@@ -1613,6 +1589,16 @@
  "pinned_source": "github",
  "repos": [
   {
+   "name": "CBR-QuATernaryons",
+   "description": "Neuro-symbolic case-based rotor attention and rule-gated episodic memory on 𝕊³ for ultra-long-context Transformers: projective retrieval, ternary prerequisite masking, fractional relative-rotor value adaptation, and null-sink fallback. PyTorch reference, formal proofs, and LaTeX source.",
+   "url": "https://github.com/000/CBR-QuATernaryons",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [],
+   "pushed_at": "2026-12-26T17:03:22Z"
+  },
+  {
    "name": "000",
    "description": "Profile README: neofetch-style SVG, live issue poll and daily feed, rebuilt by GitHub Actions",
    "url": "https://github.com/000/000",
@@ -1620,7 +1606,7 @@
    "stars": 0,
    "language": "Python",
    "topics": [],
-   "pushed_at": "2026-12-25T03:20:52Z"
+   "pushed_at": "2026-12-26T03:19:37Z"
   },
   {
    "name": "background-samplers",
@@ -1631,16 +1617,6 @@
    "language": "JavaScript",
    "topics": [],
    "pushed_at": "2026-12-11T20:25:19Z"
-  },
-  {
-   "name": "CBR-QuATernaryons",
-   "description": "Neuro-symbolic case-based rotor attention and rule-gated episodic memory on 𝕊³ for ultra-long-context Transformers: projective retrieval, ternary prerequisite masking, fractional relative-rotor value adaptation, and null-sink fallback. PyTorch reference, formal proofs, and LaTeX source.",
-   "url": "https://github.com/000/CBR-QuATernaryons",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": [],
-   "pushed_at": "2026-12-07T20:00:08Z"
   },
   {
    "name": "udacity-nd088-llm-product-proposal",
