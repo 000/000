@@ -32,11 +32,11 @@
 
 #### Recently shipped
 <!-- shipped:start -->
+- [retail-sql-analysis](https://github.com/000/retail-sql-analysis) <sub>2026-12-31</sub>
+- [tableau-data-stories](https://github.com/000/tableau-data-stories) <sub>2026-12-31</sub>
 - [CBR-QuATernaryons](https://github.com/000/CBR-QuATernaryons) <sub>2026-12-26</sub>
 - [background-samplers](https://github.com/000/background-samplers) <sub>2026-12-11</sub>
 - [udacity-nd088-llm-product-proposal](https://github.com/000/udacity-nd088-llm-product-proposal) <sub>2026-11-16</sub>
-- [000.github.io](https://github.com/000/000.github.io) <sub>2026-10-26</sub>
-- [clawd](https://github.com/000/clawd) <sub>2026-09-22</sub>
 <!-- shipped:end -->
 
 </td>
@@ -44,7 +44,7 @@
 
 #### Releases
 <!-- releases:start -->
-- <sub>No tagged releases yet. Tag one and it appears here on the next daily run.</sub>
+- [retail-sql-analysis Retail SQL analysis · Q13 correction](https://github.com/000/retail-sql-analysis/releases/tag/v1.0.1) <sub>2026-12-31</sub>
 <!-- releases:end -->
 
 </td>
